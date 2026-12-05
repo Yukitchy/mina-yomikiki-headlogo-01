@@ -40,7 +40,7 @@ button{{border:0;background:none;cursor:pointer;font:inherit}}
 .sp small{{font-size:13px;color:var(--gr)}}
 @media(max-width:760px){{.top,.case{{padding-left:14px;padding-right:14px}}.pc{{display:none}}.phone{{width:100%;max-width:390px}}.sp{{flex-direction:column;align-items:flex-start}}}}
 </style></head><body>
-<div class="top"><h1>よみきき ヘッダーロゴのサイズ 5案</h1><p>番組タブのサムネ（40px）を基準にロゴの大きさだけを変えています。ヘッダーの高さ64px・CSS・サムネは本番のまま。上がPC幅、下がスマホ幅です。</p></div>
+<div class="top"><h1>よみきき ヘッダーロゴのサイズ 5案</h1><p>番組タブのサムネ（40px）を基準にロゴの大きさだけを変えています。ロゴ画像の透明な余白は切り落としてあるので、表示サイズ＝見た目の大きさです。ヘッダーの高さ64px・CSS・サムネは本番のまま。上がPC幅、下がスマホ幅です。</p></div>
 {rows}
 <div class="top"><p>番号で選んでください。選んだ案を本番へ反映します。</p></div>
 </body></html>'''
